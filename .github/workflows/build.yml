@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Imagen en minusculas
-        run: echo "IMAGE=ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/cotizador:latest" >> $GITHUB_ENV
+        run: echo "BASE=ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/cotizador" >> $GITHUB_ENV
       - uses: docker/login-action@v3
         with:
           registry: ghcr.io
@@ -22,4 +22,6 @@ jobs:
         with:
           context: .
           push: true
-          tags: ${{ env.IMAGE }}
+          tags: |
+            ${{ env.BASE }}:latest
+            ${{ env.BASE }}:${{ github.run_number }}
