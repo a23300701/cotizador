@@ -20,7 +20,7 @@ PAGINA = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cotizador - Empresa X</title>
+<title>Cotizador - Empresa MONDONGUERA</title>
 <style>
   :root{--azul:#2563eb;--azul-osc:#1d4ed8;--texto:#1f2937;--suave:#6b7280;--borde:#e5e7eb;--fondo:#f3f4f8}
   *{box-sizing:border-box}
